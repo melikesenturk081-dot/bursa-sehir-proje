@@ -1,0 +1,162 @@
+html, body{
+    background-color: rgb(230, 230, 230);
+    margin: 0;
+    padding: 0;
+    height: auto !important;
+    min-height: 100%;
+}
+.ananav{
+    background-color: rgb(241, 241, 241);
+    border-radius: 300px;
+    justify-content: center;
+    
+}
+.header{
+ 
+    display: flex;
+    align-items: center;  
+    padding: 10px 20px;
+    justify-content: center;
+}
+.anasayfaakucuk{
+    width: 45px;
+    height: 40px;
+    gap: 100px;
+}
+.logo{
+
+    width: 220px;
+    height: 100px;
+    gap:200px;
+    
+}
+.menu{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+.menu a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+}
+.menu a:hover {
+    background-color: rgb(12, 95, 53);
+    color: rgb(255, 255, 255);
+    box-shadow: 0 0 10px rgba(12, 95, 53);
+    
+}
+.dogal-menu:hover .dropdown-menu {
+    display: block !important;
+    margin-top: 0; 
+}
+
+.dropdown-menu {
+    border: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    border-radius: 8px;
+}
+
+.dropdown-item:hover {
+    background-color: #f8f9fa;
+    color: #000;
+}
+.ana-kapsayici {
+    background-color: white !important;
+    border-radius: 20px !important;
+    overflow: hidden !important; 
+    box-shadow: 0 10px 30px rgba(107, 241, 116, 0.1) !important; 
+    max-width: 900px !important;
+    margin: 50px auto !important;
+}
+
+.ozel-bilgi-listesi {
+    list-style: none !important;
+    padding: 0 !important;
+}
+
+.ozel-bilgi-listesi li {
+    display: flex !important;
+    align-items: center !important;
+    gap: 15px !important;
+    padding: 15px 0 !important;
+    border-bottom: 1px solid #f0f0f0 !important;
+}
+
+.ozel-bilgi-listesi img {
+    width: 30px !important;
+    height: 30px !important;
+}
+.harita-cerceve {
+   width: 100% !important;
+    height: 350px !important;
+    border-radius: 25px !important;
+    overflow: hidden;
+    background-color: #eee; 
+    box-shadow: 0 10px 40px rgba(0,0,0,0.15) !important;
+    border: 5px solid white;
+    
+}
+.harita-cerceve iframe {
+    width: 100% !important;
+    height: 350px !important;
+}
+.yan-yana-kutu {
+    display: flex !important; 
+    justify-content: space-between; 
+    align-items: flex-start; 
+    margin-top: 50px;
+    padding: 0 5%;
+}
+.sag-harita {
+    flex: 0 0 55% !important;
+    margin-top: -30px !important;
+    margin-right: 15px !important;
+}
+.iletisim-baslik {
+    color: #000000; 
+    font-weight: bold;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    margin-left: 30px;
+}
+
+.ogrenci-kart-bolumu {
+    background-color: #fcfcfc;
+    border: 1px dashed #065010;
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    margin-left: 30px;
+    width:500px;
+}
+
+.kart-icerik p {
+    margin-bottom: 8px;
+    font-size: 15px;
+    color: #444;
+}
+
+.sosyal-ikon {
+    display: inline-block;
+    padding: 5px 12px;
+    margin: 5px;
+    background-color: #00529f;
+    color: white !important;
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.sosyal-ikon:hover {
+    background-color: #003a70;
+    transform: translateY(-3px);
+}
+
+.ayirici {
+    border: 0;
+    height: 1px;
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0));
+    margin: 20px 0;
+}

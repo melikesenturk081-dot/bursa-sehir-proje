@@ -1,0 +1,102 @@
+html, body{
+    background-color: rgb(230, 230, 230);
+    margin: 0;
+    padding: 0;
+    height: auto !important;
+    min-height: 100%;
+    width: 100% !important;
+    overflow-x: hidden !important;
+}
+.ananav{
+    background-color: rgb(241, 241, 241);
+    border-radius: 300px;
+    justify-content: center;
+    
+}
+.header{
+ 
+    display: flex;
+    align-items: center;  
+    padding: 10px 20px;
+    justify-content: center;
+}
+.anasayfaakucuk{
+    width: 45px;
+    height: 40px;
+    gap: 100px;
+}
+.logo{
+
+    width: 220px;
+    height: 100px;
+    gap:200px;
+    
+}
+.menu{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+.menu a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+}
+.menu a:hover {
+    background-color: rgb(12, 95, 53);
+    color: rgb(255, 255, 255);
+    box-shadow: 0 0 10px rgba(12, 95, 53);
+    
+}
+.dogal-menu:hover .dropdown-menu {
+    display: block !important;
+    margin-top: 0; 
+}
+
+.dropdown-menu {
+    border: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    border-radius: 8px;
+}
+
+.dropdown-item:hover {
+    background-color: #f8f9fa;
+    color: #000;
+}
+.kapsayıcı1{
+    display: flex !important;
+    border-radius: 15px  ;
+    box-shadow: 0 10px 30px rgba(10, 37, 10, 0.3), 
+        0 0 20px rgba(53, 221, 95, 0.2) ;
+    flex-direction: row !important;
+    justify-content: flex-start !important;
+    align-items: flex-start !important;
+}
+.ilkfoto{
+    width: 500px;   
+    height: auto;
+    margin-left: 0;
+    flex-shrink: 0;
+}
+.ilkp{
+   flex: 1;
+   text-align: justify;
+   word-wrap: break-word;
+   gap:15px !important;
+ }
+ .ikincip1{
+    width: 55%  ;
+    display: flex ;
+    align-items: center;
+    gap: 20px;
+    margin-top: 10px ;
+    padding-left: 15px ;
+    border-radius: 15px ;
+    box-shadow: 0 10px 30px rgba(10, 37, 10, 0.3), 
+        0 0 20px rgba(53, 221, 95, 0.2) ;
+    margin-left: 30px;
+    padding-top: 15px;
+}
+.ikincifoto{
+    width: 420px;   
+    height: auto;
+}
